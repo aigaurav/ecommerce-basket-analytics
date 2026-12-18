@@ -1,0 +1,17 @@
+check_name,passed,detail
+fact_sales has no non-positive quantities or prices,true,
+fact_sales has no cancellation invoices,true,
+customers excluded from RFM (net revenue <= 0),true,7 customers (info only)
+every RFM customer has exactly one segment,true,
+basket metrics are valid probabilities,true,
+lift is symmetric with confidence/support,true,
+cross-sell targets only flagged segments,true,
+dim_customer key is unique,true,
+RFM scores are all within 1..5,true,
+raw rows fully reconciled,true,1067371 of 1067371
+dim_product key is unique,true,
+fact_invoice revenue equals fact_sales revenue,true,
+voided sales and their cancellations pair 1:1 and net to zero,true,5990 pairs
+tied frequencies share one F score,true,
+every fact_sales product exists in dim_product,true,
+cross-sell never recommends an already-bought product,true,

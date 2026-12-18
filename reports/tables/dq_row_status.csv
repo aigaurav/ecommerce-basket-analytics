@@ -1,0 +1,9 @@
+row_status,n_rows,share,amount
+sale,997350,0.9654552213088411,19097385.19
+excluded_exact_duplicate,34335,,
+return,11924,0.01154267615068594,-169949.54
+excluded_zero_or_negative_price,6032,0.005839099508632806,0.00
+excluded_cancellation_of_voided_sale,5990,0.005798442648658904,-546476.43
+excluded_voided_sale,5990,0.005798442648658904,546476.43
+excluded_non_product_code,5744,0.005560309611668906,75712.11
+excluded_bad_debt_adjustment,6,5.808122853414596e-06,-147614.08
